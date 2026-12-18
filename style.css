@@ -1,13 +1,17 @@
 body {
     background-color: lime;
+    background-image: url("breakdance-cat.gif");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
     font-family: "Comic Sans MS", cursive;
     color: blue;
 }
 
-img {
-    width: 100%;
-    height: 450px;
-    border: 10px dashed magenta;
+.avatar {
+    width: 120px;
+    height: 120px;
+    border: 5px dashed magenta;
 }
 
 h1 {
