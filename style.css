@@ -50,3 +50,11 @@ li {
     margin: 5px;
     border: 2px solid green;
 }
+
+.deleteBtn {
+    background-color: red;
+    color: yellow;
+    font-size: 14px;
+    border: 3px inset purple;
+    margin-left: 20px;
+}
