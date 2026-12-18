@@ -3,9 +3,12 @@
     <head>
         <meta charset="utf-8">
         <title>Nazars task manager</title>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <h1>Hi! This is my <b>TASK MANAGER</b></h1>
+        <img src="8F70D64E-BDA2-4455-89B3-29CE74021C30.png" alt="Nazar">
+
+        <marquee><h1>HI THIS IS NAZARS BASIC TASK MANAGER</h1></marquee>
 
         <input type="text" id="taskInput" placeholder="Task title">
         <button id="addBtn">Add Task</button>
@@ -17,7 +20,7 @@
             const button = document.getElementById("addBtn");
             const list = document.getElementById("taskList");
 
-            // load saved tasks (or empty array if nothing saved yet)
+            
             let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
 
             function showTasks() {
