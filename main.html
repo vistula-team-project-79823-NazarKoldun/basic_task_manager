@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Nazars task manager</title>
+    </head>
+    <body>
+        <h1>Hi! This is my <b>TASK MANAGER</b></h1>
+
+        <input type="text" id="taskInput" placeholder="Task title">
+        <button id="addBtn">Add Task</button>
+
+        <ul id="taskList"></ul>
+
+        <script>
+            const input = document.getElementById("taskInput");
+            const button = document.getElementById("addBtn");
+            const list = document.getElementById("taskList");
+
+            // load saved tasks (or empty array if nothing saved yet)
+            let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+
+            function showTasks() {
+                list.innerHTML = "";
+                for (const task of tasks) {
+                    const li = document.createElement("li");
+                    li.textContent = task;
+                    list.appendChild(li);
+                }
+            }
+
+            button.addEventListener("click", function () {
+                const title = input.value.trim();
+                if (title === "") return;
+
+                tasks.push(title);
+                localStorage.setItem("tasks", JSON.stringify(tasks));
+
+                input.value = "";
+                showTasks();
+            });
+
+            showTasks();
+        </script>
+    </body>
+</html>
